@@ -6,7 +6,7 @@ namespace HierarchySequences
 {
     public class Sequence : ASequencable
     {
-        private List<ASequencable> _sequence = new List<ASequencable>();
+        protected List<ASequencable> _sequence = new List<ASequencable>();
         public event Action SequenceEnded;
 
         private void Awake() {
